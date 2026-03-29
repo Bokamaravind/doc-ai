@@ -1,0 +1,27 @@
+# Ignore node_modules at the root level
+node_modules/
+
+# Ignore environment files
+.env
+.env.*
+
+# Ignore lock files
+package-lock.json
+yarn.lock
+
+# Ignore build outputs
+dist/
+build/
+
+# Ignore system files
+.DS_Store
+Thumbs.db
+
+# Ignore editor/project files
+.vscode/
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
